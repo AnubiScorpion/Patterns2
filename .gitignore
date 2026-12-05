@@ -32,7 +32,7 @@ out/
 
 ### Package Files ###
 *.jar
-!artifacts/app-ibank.jar -P:profile=test
+!artifacts/app-ibank.jar
 *.war
 *.nar
 *.ear
